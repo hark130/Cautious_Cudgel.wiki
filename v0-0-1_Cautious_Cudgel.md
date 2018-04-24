@@ -43,7 +43,8 @@ View the installation wiki [here](Install_Instructions).
 [...snip...]
   Parsing file: acdc_main.pcapng
   Press [Enter] to stop parsing and [Enter] again to exit
-  Processed 20 packets```
+  Processed 20 packets
+```
 
 
 #### Example #2
